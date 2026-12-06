@@ -9,7 +9,7 @@ x-app-environment: &app-environment
 
 services:
   db:
-    image: postgres:17
+    image: postgres:19
     environment:
       POSTGRES_USER: example
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-example}
